@@ -15,6 +15,8 @@ Full-stack **JavaScript / TypeScript** developer. I build web apps with **Next.j
 
 **Projects**
 
+- [**AirCanvas**](https://github.com/muaflah786/aircanvas): paint glowing light trails in the air with your bare hands, using your webcam. Runs in the browser and exports video. [Live demo](https://muaflah786.github.io/aircanvas/)
+- [**PhoneRemote**](https://github.com/muaflah786/phone-remote): control a Windows PC and swap files from your phone. Scan a QR code, no app needed.
 - [**builderthon-26-foundation**](https://github.com/muaflah786/builderthon-26-foundation): a full-stack Next.js starter (auth, database, AI assistant, tests) built for a hackathon. [Live demo](https://builderthon-26-foundation.vercel.app)
 - [**apply**](https://github.com/muaflah786/apply): an online shop for a home and kitchen store, with an admin panel and automatic deploys to GitHub Pages.
 
