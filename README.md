@@ -2,7 +2,6 @@
 
 I'm a developer and video editor. I build web apps and browser tools in **JavaScript / TypeScript**, and I cut podcasts, trailers and short-form video.
 
-Most of what I build starts with something that annoys me: logging in to college WiFi five times a day, or getting up to find my phone just to read a six-digit code. If it bugs me, it probably bugs plenty of other people too, so I build a fix and put it out in the open.
 
 ### Projects
 
